@@ -40,3 +40,8 @@ keystore.properties
 # ─── Profiling / captures ─────────────────────────────────────────────────────
 captures/
 *.hprof
+
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
